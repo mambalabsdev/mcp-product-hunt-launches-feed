@@ -206,7 +206,7 @@ server.registerTool(
       "Get the Product Hunt launches of the days you pick, one flat row per launch: name, tagline, daily rank, votes, comments, topics, maker names with their headlines, maker profile links, the product's website and company domain, and its X and LinkedIn links, plus one free summary row per day. Filter by topic, keyword, or minimum votes; only_new returns only launches an earlier run did not. Public pages are read through the Apify proxy with robots.txt obeyed; an optional Product Hunt developer token of your own reads the daily lists from the official API and adds unfeatured launches. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN and is billed per launch row.",
     annotations: {
       title: "Get Product Hunt launches",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
