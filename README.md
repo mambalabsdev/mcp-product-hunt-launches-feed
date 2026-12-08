@@ -1,6 +1,6 @@
 # Product Hunt Launches Feed MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-product-hunt-launches-feed/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-product-hunt-launches-feed)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-product-hunt-launches-feed/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-product-hunt-launches-feed) <a href="https://serverdex.io/server/com-mambabuilt-mcp-product-hunt-launches-feed?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Product Hunt Launches Feed: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 An MCP server for the Mamba Labs [Product Hunt Daily Launches with Maker Domains](https://apify.com/mambalabs/product-hunt-launches-feed) actor on Apify. Pick the days, and get one row per Product Hunt launch with the maker names, the product's website and company domain, its X and LinkedIn links, votes, rank, and topics.
 
