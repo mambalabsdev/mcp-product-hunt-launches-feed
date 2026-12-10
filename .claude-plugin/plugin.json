@@ -1,0 +1,46 @@
+{
+  "name": "mamba-product-hunt-launches-feed",
+  "displayName": "Product Hunt Launches Feed",
+  "version": "1.0.2",
+  "description": "MCP server for Product Hunt Launches Feed. Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/product-hunt-launches-feed",
+  "repository": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "product-hunt",
+    "launches",
+    "startups",
+    "makers"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/product-hunt-launches-feed",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-product-hunt-launches-feed": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-product-hunt-launches-feed@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

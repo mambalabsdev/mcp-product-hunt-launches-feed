@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-product-hunt-launches-feed"
+        "@mambalabsdev/mcp-product-hunt-launches-feed@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
