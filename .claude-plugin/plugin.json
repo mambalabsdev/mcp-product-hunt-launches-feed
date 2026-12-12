@@ -1,7 +1,7 @@
 {
   "name": "mamba-product-hunt-launches-feed",
   "displayName": "Product Hunt Launches Feed",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Product Hunt Launches Feed. Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-product-hunt-launches-feed@1.0.2"
+        "@mambalabsdev/mcp-product-hunt-launches-feed@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"

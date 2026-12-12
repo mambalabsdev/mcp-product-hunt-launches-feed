@@ -1,6 +1,6 @@
 {
   "name": "mcp-product-hunt-launches-feed",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for Product Hunt Launches Feed. Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics. Runs on Apify. Clay-ready output.",
   "mcpServers": {
     "mcp-product-hunt-launches-feed": {
